@@ -9,7 +9,7 @@ import { Steps, Aside } from '@astrojs/starlight/components';
 
 In **Trade** mode you place your own orders, one at a time, on any venue linked to the wallet. Mimiq executes them and watches the TP/SL levels you set.
 
-Switch the wallet with `🔁 Switch mode` → Trade. The home screen shows the balances of every linked venue and `⚡ Quick order`, `➕ New order`, `📊 Positions`, `📋 Orders` and `🕘 History`.
+A 🧩 Multi wallet has the Trade buttons on its home: `⚡ Quick order`, `➕ New order`, `📊 Positions`, `📋 Orders` and `🕘 History`. To run Trade alone, switch the wallet with `🔁 Switch mode` → Trade.
 
 ![The Trade home screen with the balances per venue and the buttons Quick order, New order, Positions, Orders and History](../../../assets/screenshots/bot-trade-home.png)
 
@@ -49,9 +49,9 @@ On any ticket, `💾 Save as quick default` saves the venue, size, leverage and 
 `📊 Positions` lists your open positions. From a position you can close or reduce it with the same ticket and order types. `📋 Orders` lists your open orders with a cancel button each, and `🕘 History` your past orders.
 
 <Aside type="note" title="Settings">
-`⚙️ Settings` of a Trade wallet holds the default leverage, the default size, a confirmation for small orders, your max slippage and the quick-order defaults.
+`⚙️ Trade settings` (`⚙️ Settings` on a wallet that runs Trade alone) holds the default leverage, the default size, a confirmation for small orders, your max slippage and the quick-order defaults.
 </Aside>
 
 <Aside type="caution">
-A wallet can switch to Trade only when nothing else runs on it: no active copy, no open pair and no account shared with an automated wallet. The bot tells you what blocks the switch.
+A wallet can switch to Trade alone only when nothing else runs on it: no active copy, no open pair and no account shared with an automated wallet. The bot tells you what blocks the switch.
 </Aside>
