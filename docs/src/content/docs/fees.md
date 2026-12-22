@@ -18,7 +18,6 @@ Using Mimiq costs **1 bp (0.01%) of trade value** on the venues marked below. Th
 | Lighter (Robinhood Chain) | 3.5 bp | 1.2 bp | +1 bp | Premium account, under 1M USD volume |
 | Hibachi | 4.5 bp | 0 bp |  |  |
 | Ondo Finance | 2.5 bp | 1.0 bp | +1 bp | with the current 50% promotion (no end date announced); base 5.0 / 2.0 |
-| Perpl | 3.45 bp | 0.45 bp | +1 bp |  |
 | Extended | 2.5 bp | 0 bp | +1 bp | maker rebates possible |
 | QFEX | from 5.0 | from 2.0 |  | by asset class (equities are higher) |
 | Propr | 4.5 bp | 1.5 bp |  | Hyperliquid's standard fees, passed through at cost; plus a one-time evaluation fee |

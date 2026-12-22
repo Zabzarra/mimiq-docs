@@ -70,16 +70,6 @@
   "tag": null
  },
  {
-  "id": "perpl",
-  "name": "Perpl",
-  "role": "exec",
-  "logo": "/venues/perpl.svg",
-  "h": 25,
-  "crop": null,
-  "pill": null,
-  "tag": null
- },
- {
   "id": "extended",
   "name": "Extended",
   "role": "exec",
