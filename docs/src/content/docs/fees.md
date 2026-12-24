@@ -19,11 +19,11 @@ Using Mimiq costs **1 bp (0.01%) of trade value** on the venues marked below. Th
 | Hibachi | 4.5 bp | 0 bp |  |  |
 | Ondo Finance | 5.0 bp | 2.0 bp | +1 bp | before a referral discount on your Ondo account; the 50% promotion has ended |
 | Extended | 3.5 bp | 0 bp | +1 bp | before a referral discount on your Extended account; maker rebates possible |
-| QFEX | from 5.0 | from 2.0 |  | by asset class (equities are higher) |
+| QFEX | 0.6 to 10 bp | from 2.0 |  | by market: oil 0.6, most indices and commodities 5, single stocks 10 |
 | Propr | 4.5 bp | 1.5 bp |  | Hyperliquid's standard fees, passed through at cost; plus a one-time evaluation fee |
 
 </div>
 
 **Spot (basis trades).** Spot trades on Hyperliquid, Lighter and Lighter RH have their own fee schedule at the venue. Mimiq's 1 bp applies; on Hyperliquid only to spot sales, not to purchases.
 
-Rates are the entry level (lowest volume tier) of each venue, checked 24 Dec 2026. They fall with volume and change over time. Verify the current rates at each venue before you trade.
+Rates are the entry level (lowest volume tier) of each venue, checked 24 Dec 2026 (QFEX maker: 8 Oct 2026). They fall with volume and change over time. Verify the current rates at each venue before you trade.
