@@ -28,7 +28,7 @@ export default defineConfig({
           { label: 'Quickstart', link: '/start/quickstart/' },
           { label: 'Which mode?', link: '/start/which-mode/' },
         ]},
-        { label: 'Using the bot', autogenerate: { directory: 'guide' } },
+        { label: 'Using Mimiq', autogenerate: { directory: 'guide' } },
         { label: 'Venues and fees', link: '/venues/' },
         { label: 'Fees', link: '/fees/' },
         { label: 'Trust', items: [

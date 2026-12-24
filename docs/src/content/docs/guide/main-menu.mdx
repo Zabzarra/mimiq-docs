@@ -61,13 +61,14 @@ More: [Copy trading](/guide/copy-trading/), [Watch traders](/guide/watch-traders
 | `📌 Limit Orders` | Mirror the copied trader's resting limit orders, see [Copy trading](/guide/copy-trading/#limit-orders) |
 | `🛡 Max slippage` | How far from the price a market order may fill: 0.3, 0.5, 1.0, 1.5 or 2.0% (default 2.0%) |
 | `📚 Thin book` | When the order book cannot fill a copy trade inside your max slippage: `Skip` or `Fill in slices` |
-| `🔔 Notifications` | Toggle **Fills**, **Closes** and **Errors** |
+| `🔔 Notifications` | Toggle **Fills**, **Closes**, **Routine errors** and **External changes** (position changes made outside Mimiq), and set the liquidation warning and the Delta-Neutral alerts. Critical alerts, such as a stop that failed, are always sent |
 | `🔑 Change API Key` | Replace the credentials of a linked venue |
-| `🔀 Switch Active Venue` | Choose which linked venue the wallet trades on |
 | `➕ New Wallet` | Create another wallet |
 | `👛 Toggle Wallets` | Choose which wallets show in the menu. Hidden wallets keep running |
 | `✏️ Rename Wallet` | Rename the wallet |
 | `✏️ Rename Trader` | Rename the copied trader |
+
+A wallet with several copy flows shows one `Copy settings` button per flow instead of the copy rows above.
 
 A Trade wallet has its own settings: default leverage, default size, a confirmation for small orders, max slippage and the quick-order defaults.
 

@@ -8,6 +8,7 @@ description: What Mimiq stores, how it is protected, and what it never holds.
 - **What you give Mimiq.** Only the API credentials the venue issues for trading, never your wallet key. They cannot withdraw. [Link a venue](/guide/link-venue/) walks through it.
 - **Keys at rest.** AES-256-GCM with a separate key per user (HKDF-SHA256). The user ID is bound into every ciphertext. The message with your key is deleted from the chat.
 - **Invite-only.** Wrong invite codes lock a user out for a while. A per-user rate limit applies to every action in the bot.
+- **Web login.** When you log in on mimiq.tech with Telegram, the bot asks you to confirm. Only confirm a login that you started yourself.
 - **Fee approvals.** The signing page checks that the right wallet is connected before it asks for a signature. The server checks the signer again.
 - **Logs.** The bot token is removed from all log output.
 - **Open for review.** The security-relevant source code is available to reviewers on request. Write to mimiq.tech@proton.me. It is for reading, not for reuse.

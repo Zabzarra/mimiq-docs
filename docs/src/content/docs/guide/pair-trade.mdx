@@ -21,7 +21,7 @@ A 🧩 Multi wallet has `➕ New Pair Trade` and `🧺 My Pair Trades` on its ho
 
    | Setting | Meaning |
    |---|---|
-   | `🔀 Fill` | `Market` (all legs at once), `Limit` (a resting order per leg, at your price) or `Chase` (the order follows the market until it is filled). Each leg can get its own type, and a market fill can be spread over time as a TWAP |
+   | `🔀 Fill` | `Market` (all legs at once), `Limit` (a resting order per leg, at your price) or `Chase` (the order follows the market until it is filled). Each leg can get its own type, also `Scale` (several orders between two prices), and a market fill can be spread over time as a TWAP |
    | `📉 Slippage` | No market order is sent beyond this distance from the price |
    | `⏱ Timeout` | With limit orders: how long they may rest before they are cancelled |
    | `❓ If a leg fails` | When not every leg fills: `Roll back` (close what filled), `Ask me` (buttons: retry the missing legs, close what filled, or keep as is) or `Retry x2` (try twice, then ask) |
@@ -46,8 +46,8 @@ With rebalance **off**, Mimiq never trades on the balance. If you close part of 
 | Button | Effect |
 |---|---|
 | `Close <token>` | Close one leg |
-| `✂️ Close part` | Close a share of the legs at market; the legs stay open with the rest |
-| `Close all legs` | Close the whole Pair Trade, after a confirmation |
+| `✂️ Close part` | Close a share of the legs, at market or with a chase; the legs stay open with the rest |
+| `Close all legs` | Close the whole Pair Trade, after a confirmation: at market, or with limit, chase or TWAP orders |
 | `📈 Chart` | A chart of the Pair Trade |
 
 <Aside type="caution">

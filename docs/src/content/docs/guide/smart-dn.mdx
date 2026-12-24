@@ -1,20 +1,20 @@
 ---
 title: Smart DN plans
-description: Repeating Delta-Neutral cycles on a fixed pair.
+description: Repeating Delta-Neutral cycles that open, hold and close on their own.
 sidebar:
   order: 9
 ---
 
 import { Steps } from '@astrojs/starlight/components';
 
-A **plan** opens a pair on the symbol and venues you pick, holds it, closes it, waits, and repeats. The wallet must be in 🧩 Multi or DN mode.
+A **plan** opens a pair on the venues you pick, with your symbol or the best one it finds, holds it, closes it, waits, and repeats. The wallet must be in 🧩 Multi or DN mode.
 
 <Steps>
 
 1. Open `🤖 Smart DN` and tap `➕ New plan`.
-2. Go through the same steps as a new pair: venues, symbol, leverage, size.
-3. Set the cycle options below.
-4. Start it with `✅ Start now`.
+2. Go through the six short steps: venues (at least two), symbols, size, leverage, hold time and cooldown. For the symbols choose `🔎 Auto` (best funding on your venues), `📌 Pool` (symbols you list) or `🔒 Fixed pair`.
+3. The plan is saved paused. Change the cycle options below if you like.
+4. Start the plan. Nothing opens before that.
 
 </Steps>
 

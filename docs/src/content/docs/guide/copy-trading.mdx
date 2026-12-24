@@ -71,9 +71,15 @@ Trades below 10 USD are skipped (1 USD on RiseX, Hibachi and Extended). A single
 | `🎯 Choose which to close` | Opens your positions to pick |
 | `⏸ Keep positions & stop` | Stops copying, leaves the positions open |
 
+## Several traders
+
+One wallet can copy several traders. Tap `➕ Add copy flow`, pick a linked venue that no other copy uses, and set the trader. Each venue takes one copy flow.
+
+Every flow has its own settings and can be paused or removed. Removing a flow closes its copied positions first.
+
 ## Limit orders
 
-By default Mimiq copies position changes with market orders. Switch `Market | Limit` in the menu (or `📌 Limit Orders` under Settings) to **Limit**, and the trader's resting limit orders are mirrored on your venue as well. This works for traders on Hyperliquid, Arcus and RiseX, on every target venue.
+By default Mimiq copies position changes with market orders. Switch `Market | Limit` in the menu (or `📌 Limit Orders` under Settings) to **Limit**, and the trader's resting limit orders are mirrored on your venue as well. This works for traders on Hyperliquid, Arcus, RiseX and TxFlow, on every target venue.
 
 ![The copy menu with Limit mode on: stop loss, chase and early-fill line, and the Market and Limit buttons](../../../assets/screenshots/bot-copy-menu-limit.png)
 

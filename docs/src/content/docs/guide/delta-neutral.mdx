@@ -53,7 +53,8 @@ Each order type is offered only where both venues support it.
 | `🛡 Auto-close` | Close the pair when funding turns against it |
 | `💰 Cost cap` | Limit what the funding-turn close may cost; `🗑 Remove cap` clears it |
 | `📈 Chart` | A chart of the pair |
-| `❌ Close` | Close both legs after a confirmation that shows the expected PnL |
+| `✂️ Close part` | Close a share of both legs, at market or with a chase |
+| `❌ Close` | Close both legs after a confirmation that shows the expected PnL. The order type can be market, limit, chase or TWAP |
 
 <Aside type="caution">
 Every pair is a real position on both venues. If one venue is unreachable, the bot tells you instead of guessing the state.
